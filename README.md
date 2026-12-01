@@ -1,6 +1,6 @@
 # nrp-content-pipeline
 
-Executable run plan (noizu.run-plan/v1) that produces a validated editorial content plan for a site: sourced research corpus, demand-scored topic backlog, publish-ready abstracts, a horizon-complete editorial calendar, and handoff notes (draft assignments + cross-post map).
+Executable run plan (nrp.run-plan/v1) that produces a validated editorial content plan for a site: sourced research corpus, demand-scored topic backlog, publish-ready abstracts, a horizon-complete editorial calendar, and handoff notes (draft assignments + cross-post map).
 
 ## Install
 

@@ -1,7 +1,7 @@
 ---
 name: nrp-content-pipeline
 description: >
-  Executable run plan (noizu.run-plan/v1) that produces a validated editorial content
+  Executable run plan (nrp.run-plan/v1) that produces a validated editorial content
   plan for a site: sourced research corpus, demand-scored topic backlog, publish-ready
   abstracts, a horizon-complete editorial calendar, and handoff notes (draft
   assignments + cross-post map). Gated by bundled checkers, crash-safe resumable.
@@ -19,7 +19,7 @@ stops deliberately at the handoff line — no publishing happens inside a run.
 
 The pipeline phases mirror the **content-generator** skill's five-phase workflow
 (research → validate → ideate → abstract → calendar) as milestones, plus a handoff
-milestone. The normative contract is `plan.yaml` (schema `noizu.run-plan/v1`); the
+milestone. The normative contract is `plan.yaml` (schema `nrp.run-plan/v1`); the
 runner validates it, collects inputs, executes steps in order, enforces milestone gates,
 and supports crash-safe resume.
 
